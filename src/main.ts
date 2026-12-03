@@ -36,6 +36,7 @@ async function main() {
     }
 
     // Sell for the day and report
+    console.log(`You have enough supplies for ${stand.cupsWeCanMake()} cups.`);
     const sold = stand.runDay(weather);
     console.log(`\nYou sold ${sold} cups!`);
     console.log("Supplies left:", stand.getInventory());

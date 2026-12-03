@@ -86,4 +86,14 @@ export class LemonadeStand {
     return sold;
   }
 
+    // How many cups can we make with what's in the inventory?
+  cupsWeCanMake(): number {
+    return Math.min(
+      this.inventory.cups,
+      Math.floor(this.inventory.lemons / this.recipe.lemons),
+      Math.floor(this.inventory.sugar / this.recipe.sugar),
+      Math.floor(this.inventory.ice / this.recipe.ice),
+    );
+  }
+
 }
