@@ -18,4 +18,13 @@ export class Weather {
   describe(): string {
     return `${this.condition}, ${this.temperature}°F`;
   }
+
+    // How many people want lemonade today: more when it's hot and sunny
+  customerCount(): number {
+    const conditionFactor = { sunny: 1.0, cloudy: 0.7, rainy: 0.3 }[this.condition];
+    const base = (this.temperature - 50) * 2; // 55°F gives 10 people, 100°F gives 100
+    const randomness = 0.8 + Math.random() * 0.4; // up to 20% more or less
+    return Math.round(base * conditionFactor * randomness);
+  }
+  
 }

@@ -1,3 +1,5 @@
+import type { Weather } from "./weather";
+
 // The four kinds of supplies, and how many of each we have
 export interface Supplies {
   cups: number;
@@ -69,4 +71,19 @@ export class LemonadeStand {
     this.cash += this.pricePerCup;
     return true;
   }
+
+   // Simulate one day of selling. Returns how many cups were sold.
+  runDay(weather: Weather): number {
+    const customers = weather.customerCount();
+    let sold = 0;
+    for (let i = 0; i < customers; i++) {
+      if (this.sellCup()) {
+        sold++;
+      } else {
+        break; // out of supplies, can't sell any more today
+      }
+    }
+    return sold;
+  }
+
 }
