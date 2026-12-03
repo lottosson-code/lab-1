@@ -1,0 +1,11 @@
+1. As a player, I want to see the weather at the start of each day so that I
+   can guess how much lemonade I'll sell.
+
+2. As a player, I want to see today's supply prices and choose how much to buy
+   so that I can stock my stand without running out of money.
+
+3. As a player, I want to set a recipe for my lemonade so that each cup I sell
+   uses the right amount of lemons, sugar, and ice from my supplies.
+
+4. As a player, I want to see how many cups I sold, what supplies are left,
+   and my cash balance at the end of each day so that I can plan for tomorrow.
